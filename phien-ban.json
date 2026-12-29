@@ -1,12 +1,14 @@
 {
- "phien_ban": "5.4.9",
+ "phien_ban": "5.5.0",
  "ngay": "2026-12-29",
- "tep": "cap-nhat/so-ke-toan-5.4.9.zip",
- "sha256": "2f7fa6bc127839a36aa95209f2476d2fcab44026033503cc6a7986b73dff66bb",
- "kich_thuoc": 301949,
+ "tep": "cap-nhat/so-ke-toan-5.5.0.zip",
+ "sha256": "ecbc86b5c2e9fc0b671e3826b66aa568fb19913029b45322b0de795bc073da76",
+ "kich_thuoc": 310471,
  "ghi_chu": [
-  "In / Lưu PDF hóa đơn mua vào và bán ra: bấm In ở danh sách hóa đơn, hoặc mở hóa đơn rồi bấm In / Lưu PDF. Hóa đơn đã bị hủy hoặc bị thay thế có dòng báo đỏ trên bản in.",
-  "Tải XML: lấy lại file XML gốc của từng hóa đơn để gửi khách."
+  "Máy tự chọn tài khoản cho từng hóa đơn, ghi rõ lý do: theo tài khoản bạn đã đặt, sổ MISA đã nạp, hàng công ty có bán ra và tên hàng. Tờ đã rõ được tích sẵn; tờ cần xem thì không tích.",
+  "Sửa tài khoản ngay trên dòng hóa đơn rồi bấm Lưu tài khoản đã sửa: máy nhớ theo tên hàng cho mọi hóa đơn sau.",
+  "Định khoản lại hóa đơn đã ghi sổ: xem trước theo nhóm những tờ bản cũ ghi hết vào tài khoản mặc định, chọn nhóm rồi đổi một lần. Tự sao lưu trước khi đổi.",
+  "Sửa lỗi máy học nhầm tài khoản 131 từ hóa đơn điều chỉnh giảm, làm một số hóa đơn bán ghi Nợ 131 / Có 131."
  ],
- "chu_ky": "S0ARsKXwTV93zO3JOd99OEnXU3consMwSOW4DhCHxX0AXTAPwpJ3pwyvu2hQjoOZSvXrBo2jONGL9kFQD-ki94n9y6IigxWxNLox7EKpKDiJfwv9ZTvAWFjVNgxp0Y9ivcrUK6137kZ7DrjEcUw5gDnk2bHY4sEUrahJllx2j6SQnIz5JbFbv3gzwyPWNGGFV-4YUdE6HanRw9iynXSccNg0vawki4m0hFvRbQ6yOHbYR_V_6VdwwjvjL5vXStNiQ50DHewlfi6z66KfAHG7WTwV4C6-4AwCLiccshcp-X6ADnN7MepLHKcFdtHV8JcQIxPXIi6UFAmeZR13RqloMw"
+ "chu_ky": "qOQcSeaPrk4Kp9oIGcrjze2B2bbDi5Uocb6urfcF2TjY_vTNrb7tVm4753JVh7wBBR19wTHxIetBOD7fdwIZGDqWo5HKjhHm0KtA2VA4aMzz0jDZOOygO5MMzggabdeyNb51wQLjDOKyM2fZ_nqpCGZWNDt9sJjZxpUpSObecWN3d9Syl6ITxjllzP_bqZy351TZAecweN320vmy5gPT1aqWBBUXfhdtsztZRHngI_9m8h7ArIXW5l-oO2vvtPm31a1pKgnU21VerpUTTPXuivQbBzoXvuIMyGZjx_52lTOgXX7sv7xRxiGsjzmI2dFPNuvwkZPu9uRqqUsSDJwitw"
 }
