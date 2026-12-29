@@ -1,14 +1,13 @@
 {
- "phien_ban": "5.5.0",
+ "phien_ban": "5.5.1",
  "ngay": "2026-12-29",
- "tep": "cap-nhat/so-ke-toan-5.5.0.zip",
- "sha256": "ecbc86b5c2e9fc0b671e3826b66aa568fb19913029b45322b0de795bc073da76",
- "kich_thuoc": 310471,
+ "tep": "cap-nhat/so-ke-toan-5.5.1.zip",
+ "sha256": "45f54e561bc662253f78868edcfef7a34cd5528dc58a211652ad708bd2c588fc",
+ "kich_thuoc": 312840,
  "ghi_chu": [
-  "Máy tự chọn tài khoản cho từng hóa đơn, ghi rõ lý do: theo tài khoản bạn đã đặt, sổ MISA đã nạp, hàng công ty có bán ra và tên hàng. Tờ đã rõ được tích sẵn; tờ cần xem thì không tích.",
-  "Sửa tài khoản ngay trên dòng hóa đơn rồi bấm Lưu tài khoản đã sửa: máy nhớ theo tên hàng cho mọi hóa đơn sau.",
-  "Định khoản lại hóa đơn đã ghi sổ: xem trước theo nhóm những tờ bản cũ ghi hết vào tài khoản mặc định, chọn nhóm rồi đổi một lần. Tự sao lưu trước khi đổi.",
-  "Sửa lỗi máy học nhầm tài khoản 131 từ hóa đơn điều chỉnh giảm, làm một số hóa đơn bán ghi Nợ 131 / Có 131."
+  "Danh sách hóa đơn có thanh lọc: tìm theo người bán, số hóa đơn, mặt hàng; lọc theo tình trạng (Cần xem, Đã rõ, Đã ghi sổ), tài khoản và lý do máy chọn.",
+  "Tích tất cả các tờ đang hiện, đổi tài khoản một lần cho các tờ đã tích. Chỉ ghi sổ những tờ đã tích và đang hiện.",
+  "Hiện mặt hàng ngay trên danh sách, và tài khoản đã ghi của các hóa đơn đã ghi sổ."
  ],
- "chu_ky": "qOQcSeaPrk4Kp9oIGcrjze2B2bbDi5Uocb6urfcF2TjY_vTNrb7tVm4753JVh7wBBR19wTHxIetBOD7fdwIZGDqWo5HKjhHm0KtA2VA4aMzz0jDZOOygO5MMzggabdeyNb51wQLjDOKyM2fZ_nqpCGZWNDt9sJjZxpUpSObecWN3d9Syl6ITxjllzP_bqZy351TZAecweN320vmy5gPT1aqWBBUXfhdtsztZRHngI_9m8h7ArIXW5l-oO2vvtPm31a1pKgnU21VerpUTTPXuivQbBzoXvuIMyGZjx_52lTOgXX7sv7xRxiGsjzmI2dFPNuvwkZPu9uRqqUsSDJwitw"
+ "chu_ky": "jRAaZ7cIw5inmOYaVIZ1iiTbENpZNgR1aL5KAEFLrC837HqaYnoyUXcIsYgAAO4EgN8ktpW6UC-aLsRskuYtev3zid7Q9gOevrcqeju4iKfRFxCu4yrkQFCrgJOmPmUZOXqahnwPwl0CYr6SopJksFtcD_Ey-3h3nIYxSDe_Jsrqb5Y1kyFOFUH7uDnmesG_scP0TGlqam0tk0nHsQxbfLfDWTbMuhem3L6MoobeclJeR9LGVCkASH7diMaXisGsCuJS5XXZrkoLU8kIxvVM4cIMxDBMvV_3-A0Lv6RICtMri4-aX1PAA_KqJETHABRY_ioYnQsJo6WaDb1DrKvT5w"
 }
