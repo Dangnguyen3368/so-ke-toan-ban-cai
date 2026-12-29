@@ -1,15 +1,16 @@
 {
- "phien_ban": "5.7.0",
+ "phien_ban": "5.8.0",
  "ngay": "2026-12-29",
- "tep": "cap-nhat/so-ke-toan-5.7.0.zip",
- "sha256": "e9406e88b892e736653b4fb03310e8e187c05ccd4778b1d023611a29585c7e21",
- "kich_thuoc": 331152,
+ "tep": "cap-nhat/so-ke-toan-5.8.0.zip",
+ "sha256": "80e8435d4ff7cb100cfb999570677173e15effedc4268b7697842da1461e1090",
+ "kich_thuoc": 341627,
  "ghi_chu": [
-  "Kết nối ngân hàng qua dịch vụ BankOpenAPI: tự tải giao dịch về phần Ngân hàng, chỉ đọc, không chuyển tiền và không tự ghi sổ. Bạn tự đăng ký dịch vụ và dán mã API vào app; dịch vụ này có thu phí riêng.",
-  "Giao dịch tải qua kết nối và file sao kê được ghép với nhau, không ghi hai lần. Dòng chưa chắc thì ghi rõ Có thể trùng để bạn xem.",
-  "Kết nối không có số dư, và tùy ngân hàng có thể thiếu giao dịch, nên cuối kỳ vẫn cần nạp file sao kê để đối chiếu.",
-  "Sửa số dư ngân hàng ở Đối chiếu số dư bị lấy nhầm số dư giữa ngày khi file sao kê xếp giao dịch mới nhất lên đầu (như TPBank).",
-  "Nạp nhầm file lịch sử lệnh chuyển tiền thì app báo rõ cần tải loại file nào."
+  "Ngân hàng → Phân loại nhanh, cho người không biết kế toán: mỗi khoản tiền chọn một câu lời thường kèm số tài khoản, ví dụ Khách mua hàng · 5111, rồi bấm Lưu. Chọn nhầm thì bấm Chọn lại.",
+  "Máy nhớ theo người chuyển hoặc từ khóa để lần sau chọn sẵn; có từ khóa mẫu cho bán hàng, ăn uống, dịch vụ, cho thuê nhà. Khoản không chắc thì để trống.",
+  "Tiền khách đặt cọc có danh sách riêng, bấm Đã giao hàng mới tính vào doanh thu.",
+  "Hộ, cá nhân kinh doanh có nhóm Cho thuê nhà, mặt bằng (tài khoản 5117), thuế GTGT 5% và TNCN 5%.",
+  "Sổ S2a-HKD, S2b-HKD tính thuế theo mức 1 tỷ đồng/năm từ 2026: từ 1 tỷ trở xuống không phải nộp, trên 1 tỷ thì TNCN chỉ tính trên phần vượt. Thuế hiện lũy kế từ đầu năm.",
+  "Quy tắc tự hạch toán: từ khóa dài hơn được xét trước."
  ],
- "chu_ky": "CKHUbN37igAxiVAoydY2g59dJF9D9HMs2KQ3z4oSrj3NlZ9skvTNQEyEOpknh7J82fs1KfkpGIuyj9Rjz6E37oDos3FUIfVFxSn3NnFdD06R94mnohonFrbVWMTrgGtvGTnN-Q0-wz2-zp0RPoozK8go8-YAonZVyymVA-gDqsOeokzjXyj87DN8TKI_xSeU92gt6BBlGGN30BQ-P19dkhwkTUM2C2wLzB0LkIzWBXYumwC7kp-PJ01lWGYOGTwMTjRpKWWKTD2MPH4NB5pFFA8ALBWNzVa5X_K4we6e06DBwSZbFq8Nj0GWA3LpV5XK58--76cxldRoPrZ5Kpe61w"
+ "chu_ky": "NBDUQYQdkk9dIT4X0RoambS5nSNNBdkIzCUj1UFY31jTTPFOXC32kiE97ySRJyXqaC80T3nYpXrs2entbvxgiT9PziFX3ILcjVx-umNGvkop18fC5E_qJDbKbZ9pcptYLi_LOCplosbu1ivpOneroT2gINtXnhl70k8yqxJOT_0BIiipAU9XKDtx-b9gS0TnO7B3wuuEFmenYvKUHqQ_XYPRSTJFiPe9ww8dQJZ9tlj1mh7ISB-pCnVAXXg4cAaCz2vTH68B3OfstKdFX6inVhrhW-Yu133izza8rm13SCzB2whhdl8lFcdgu1CEPnXigcR-hf5atCT8SD1n-QzPdA"
 }
