@@ -1,16 +1,17 @@
 {
- "phien_ban": "5.8.0",
+ "phien_ban": "5.8.1",
  "ngay": "2026-12-29",
- "tep": "cap-nhat/so-ke-toan-5.8.0.zip",
- "sha256": "80e8435d4ff7cb100cfb999570677173e15effedc4268b7697842da1461e1090",
- "kich_thuoc": 341627,
+ "tep": "cap-nhat/so-ke-toan-5.8.1.zip",
+ "sha256": "e885393306f3d56f0391ee394300f3a0ad144a2cf1e0b755fbc5a6ee37269a72",
+ "kich_thuoc": 361085,
  "ghi_chu": [
-  "Ngân hàng → Phân loại nhanh, cho người không biết kế toán: mỗi khoản tiền chọn một câu lời thường kèm số tài khoản, ví dụ Khách mua hàng · 5111, rồi bấm Lưu. Chọn nhầm thì bấm Chọn lại.",
-  "Máy nhớ theo người chuyển hoặc từ khóa để lần sau chọn sẵn; có từ khóa mẫu cho bán hàng, ăn uống, dịch vụ, cho thuê nhà. Khoản không chắc thì để trống.",
-  "Tiền khách đặt cọc có danh sách riêng, bấm Đã giao hàng mới tính vào doanh thu.",
-  "Hộ, cá nhân kinh doanh có nhóm Cho thuê nhà, mặt bằng (tài khoản 5117), thuế GTGT 5% và TNCN 5%.",
-  "Sổ S2a-HKD, S2b-HKD tính thuế theo mức 1 tỷ đồng/năm từ 2026: từ 1 tỷ trở xuống không phải nộp, trên 1 tỷ thì TNCN chỉ tính trên phần vượt. Thuế hiện lũy kế từ đầu năm.",
-  "Quy tắc tự hạch toán: từ khóa dài hơn được xét trước."
+  "Trợ lý AI: chọn model bằng cách bấm vào danh sách, có ghi model nào rẻ, model nào kỹ và giá tham khảo; bấm Lấy danh sách mới từ hãng để xem đúng các model mã API của bạn dùng được.",
+  "AI chạy trên máy này: không cần cài LM Studio hay Ollama. App xem RAM và card đồ họa, chỉ ra mức hợp với máy (Nhẹ, Vừa, Mạnh), bấm Tải và dùng là xong. Miễn phí, dữ liệu không ra khỏi máy.",
+  "AI chọn tài khoản đúng hơn nhờ bảng cách chọn tài khoản. AI trên máy đọc ảnh hóa đơn thì app tự xét mua hay bán theo mã số thuế, tự lập định khoản và báo chỗ nghi đọc sai.",
+  "Ai đã có LM Studio hoặc Ollama thì app tự thấy model sẵn có, bấm chọn là dùng.",
+  "Kết nối ngân hàng: cập nhật link đăng ký BankOpenAPI.",
+  "Các model hãng đã ngừng (gpt-5, gpt-5-mini, gpt-5-nano, deepseek-chat, deepseek-reasoner) được tự chuyển sang model đang chạy.",
+  "Sao kê ngân hàng: khoản tiền ra có chữ SMS không còn bị coi nhầm là phí ngân hàng."
  ],
- "chu_ky": "NBDUQYQdkk9dIT4X0RoambS5nSNNBdkIzCUj1UFY31jTTPFOXC32kiE97ySRJyXqaC80T3nYpXrs2entbvxgiT9PziFX3ILcjVx-umNGvkop18fC5E_qJDbKbZ9pcptYLi_LOCplosbu1ivpOneroT2gINtXnhl70k8yqxJOT_0BIiipAU9XKDtx-b9gS0TnO7B3wuuEFmenYvKUHqQ_XYPRSTJFiPe9ww8dQJZ9tlj1mh7ISB-pCnVAXXg4cAaCz2vTH68B3OfstKdFX6inVhrhW-Yu133izza8rm13SCzB2whhdl8lFcdgu1CEPnXigcR-hf5atCT8SD1n-QzPdA"
+ "chu_ky": "Drr6-dMJpF-Voyiv-DvtpaLVXQj-fZe-nIk4-NJuFhi9Cx1VYCgwpLZ84-3aXIZhch04xa2x9T33zijxHOX_Ldp35yUxtQFWrXY-JcpVbBvwOvxpGaHvL4xccmdQ8rm1U3YHVxqKdFCBRwqd669LtOGy_wBgR4vpNDDTMRpnWi5MjVxx-1_iJCf1MfKtZkYYb-wrIlrU2baOR-gVCgbDTxWRWFGnbC_HnWbknRVwX8aV_cvYqO0F0DOTEnUvRc1NwWMlVaGy5WGu2RvTWZphJcpmUh7EO_P6C-7epnXWAbizOPvJ_quhHvIIQSQSmcL2w6kuFLitjqPBKZXzKfcmYw"
 }
