@@ -1,17 +1,13 @@
 {
- "phien_ban": "5.8.1",
- "ngay": "2026-12-29",
- "tep": "cap-nhat/so-ke-toan-5.8.1.zip",
- "sha256": "e885393306f3d56f0391ee394300f3a0ad144a2cf1e0b755fbc5a6ee37269a72",
- "kich_thuoc": 361085,
+ "phien_ban": "5.8.2",
+ "ngay": "2026-12-30",
+ "tep": "cap-nhat/so-ke-toan-5.8.2.zip",
+ "sha256": "fd96d535b0b7f570f083c44f1fc48552b3398ec27e2f7b4e19053db0a7820629",
+ "kich_thuoc": 362672,
  "ghi_chu": [
-  "Trợ lý AI: chọn model bằng cách bấm vào danh sách, có ghi model nào rẻ, model nào kỹ và giá tham khảo; bấm Lấy danh sách mới từ hãng để xem đúng các model mã API của bạn dùng được.",
-  "AI chạy trên máy này: không cần cài LM Studio hay Ollama. App xem RAM và card đồ họa, chỉ ra mức hợp với máy (Nhẹ, Vừa, Mạnh), bấm Tải và dùng là xong. Miễn phí, dữ liệu không ra khỏi máy.",
-  "AI chọn tài khoản đúng hơn nhờ bảng cách chọn tài khoản. AI trên máy đọc ảnh hóa đơn thì app tự xét mua hay bán theo mã số thuế, tự lập định khoản và báo chỗ nghi đọc sai.",
-  "Ai đã có LM Studio hoặc Ollama thì app tự thấy model sẵn có, bấm chọn là dùng.",
-  "Kết nối ngân hàng: cập nhật link đăng ký BankOpenAPI.",
-  "Các model hãng đã ngừng (gpt-5, gpt-5-mini, gpt-5-nano, deepseek-chat, deepseek-reasoner) được tự chuyển sang model đang chạy.",
-  "Sao kê ngân hàng: khoản tiền ra có chữ SMS không còn bị coi nhầm là phí ngân hàng."
+  "Đối chiếu số dư ngân hàng: cộng cả giao dịch mới tải qua Kết nối ngân hàng vào số dư sao kê, nên không còn báo chênh sai mỗi khi có giao dịch mới.",
+  "Đối chiếu số dư ngân hàng: nếu chênh do tiền có sẵn trước giao dịch đầu tiên thì app nói rõ và có nút Ghi số dư ban đầu.",
+  "AI gợi ý tài khoản: không còn chọn tài khoản tổng hợp như 112, và app chặn ghi sổ khi tài khoản đối ứng trùng tài khoản ngân hàng."
  ],
- "chu_ky": "Drr6-dMJpF-Voyiv-DvtpaLVXQj-fZe-nIk4-NJuFhi9Cx1VYCgwpLZ84-3aXIZhch04xa2x9T33zijxHOX_Ldp35yUxtQFWrXY-JcpVbBvwOvxpGaHvL4xccmdQ8rm1U3YHVxqKdFCBRwqd669LtOGy_wBgR4vpNDDTMRpnWi5MjVxx-1_iJCf1MfKtZkYYb-wrIlrU2baOR-gVCgbDTxWRWFGnbC_HnWbknRVwX8aV_cvYqO0F0DOTEnUvRc1NwWMlVaGy5WGu2RvTWZphJcpmUh7EO_P6C-7epnXWAbizOPvJ_quhHvIIQSQSmcL2w6kuFLitjqPBKZXzKfcmYw"
+ "chu_ky": "BeOGo7spd4i18MtdWxkTHKp_O3uhfMAL6f4J4wn3O1hyzJKT6mF-77QOqJXTmjCGUvVH4uYQdCJw8vX6YqMsEGFfm5Hcz_mKcFT_93UXLJEs_coDDd7JWTNCSrCpsfMatSeV3SOYKE8m-AIvyHYrn6qTXkE9AXrNFXl1fiYOKfhikhg0JaeipNWb0k57MgA7ygoTVNZ3NMPw8MZ8ay9781HWoYFhziYgexu9d-vyFjEMsPkXB9Mc1k-iQfQDuVvoSbNdOWLObTBtxWhDlFZc9fUXIznj6E6oSHNf8_TIrq-QxRoTYVYruWemcc9giBAZEZFA3xv1S2jaOcxWfxxdZw"
 }
