@@ -1,13 +1,12 @@
 {
- "phien_ban": "5.4.8",
+ "phien_ban": "5.4.9",
  "ngay": "2026-12-29",
- "tep": "cap-nhat/so-ke-toan-5.4.8.zip",
- "sha256": "ea9d2cec299dd49e73e7dfb4e838ebdd5dc8cb15ab208698cb8decd9593f5441",
- "kich_thuoc": 297442,
+ "tep": "cap-nhat/so-ke-toan-5.4.9.zip",
+ "sha256": "2f7fa6bc127839a36aa95209f2476d2fcab44026033503cc6a7986b73dff66bb",
+ "kich_thuoc": 301949,
  "ghi_chu": [
-  "Hóa đơn bán hàng của hộ kinh doanh (mẫu số 2, không tách thuế GTGT): tiền hàng lấy theo tổng thanh toán nên ghi sổ được; hóa đơn đã tải về tự được bổ sung.",
-  "Sửa lỗi ghi sai số tiền, ngược Nợ/Có khi hóa đơn loại này có nhiều mặt hàng dùng tài khoản khác nhau. Nếu bản cũ đã ghi sai, trang Hóa đơn liệt kê chứng từ cần xóa và ghi lại.",
-  "Hóa đơn bán ra mẫu số 2 không còn bị xếp nhầm vào nhóm 10% trên tờ khai 01/GTGT."
+  "In / Lưu PDF hóa đơn mua vào và bán ra: bấm In ở danh sách hóa đơn, hoặc mở hóa đơn rồi bấm In / Lưu PDF. Hóa đơn đã bị hủy hoặc bị thay thế có dòng báo đỏ trên bản in.",
+  "Tải XML: lấy lại file XML gốc của từng hóa đơn để gửi khách."
  ],
- "chu_ky": "edzTJMA1_v3BYpD04wmNzEYulNrFANslQmYGjwR2uTmUaVAr29wyrEtdD1DuOnruKx7Mmse0ECMwiXx3ki5PcWrcpQKghvVmp9MPjaEnEqrKp_j0PxtYVUBk5eBib5yAbLEGsHaciObIDwzIpGIehs_YEVv6-343n-CrIjg-EvaW7xNo6_qOghh-jGZakYkfcURqYVOsA9HJRmXlJFu_0xX3kFXONGKNYw3ceddqS9fULHmODkl16TJcr9sm6CB4tc65QfSPMZG6V8OKPIkxKGqBSKXmf6IHgFX_OwxophfNv6LALd3SI4Pl08-QaDjicTZPDt1kt66-h_ULh1A0kw"
+ "chu_ky": "S0ARsKXwTV93zO3JOd99OEnXU3consMwSOW4DhCHxX0AXTAPwpJ3pwyvu2hQjoOZSvXrBo2jONGL9kFQD-ki94n9y6IigxWxNLox7EKpKDiJfwv9ZTvAWFjVNgxp0Y9ivcrUK6137kZ7DrjEcUw5gDnk2bHY4sEUrahJllx2j6SQnIz5JbFbv3gzwyPWNGGFV-4YUdE6HanRw9iynXSccNg0vawki4m0hFvRbQ6yOHbYR_V_6VdwwjvjL5vXStNiQ50DHewlfi6z66KfAHG7WTwV4C6-4AwCLiccshcp-X6ADnN7MepLHKcFdtHV8JcQIxPXIi6UFAmeZR13RqloMw"
 }
