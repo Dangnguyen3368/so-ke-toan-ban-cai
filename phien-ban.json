@@ -1,12 +1,16 @@
 {
- "phien_ban": "5.5.2",
+ "phien_ban": "5.6.0",
  "ngay": "2026-12-29",
- "tep": "cap-nhat/so-ke-toan-5.5.2.zip",
- "sha256": "3e105cf6fbd97217e6044df610737630ddcc13092449f80d569af556d52d00b3",
- "kich_thuoc": 313870,
+ "tep": "cap-nhat/so-ke-toan-5.6.0.zip",
+ "sha256": "f71dbddd575a6007256681b89d820aad722dae203a391d455c79d0f521ce3098",
+ "kich_thuoc": 319492,
  "ghi_chu": [
-  "Danh sách hóa đơn: tích và đổi tài khoản được cả hóa đơn đã ghi sổ. Máy hỏi lại và tự sao lưu trước khi đổi sổ, phiếu kho đổi theo.",
-  "Không đổi được từ danh sách: chứng từ đã sửa tay và kỳ đã khóa sổ. Dòng đó ghi rõ lý do và có đường dẫn tới chứng từ."
+  "Kho: gộp hàng cùng loại nhưng khác tên trên hóa đơn mua và bán, để kho không âm và giá vốn đủ. Máy đề xuất nhóm, bạn xem rồi lưu.",
+  "Hàng bán ra có tên chưa có trong kho nay được nhắc và đưa vào nhóm, trước đây bị bỏ qua nên thiếu giá vốn.",
+  "Tính giá xuất cho nhiều tháng một lần, tự sao lưu trước khi ghi sổ.",
+  "Hóa đơn không có tiền (điều chỉnh thông tin, thay thế về 0) ghi rõ không cần ghi sổ, kèm số hóa đơn gốc; không còn nằm trong nhóm Cần xem và không bị nhắc là chưa ghi sổ.",
+  "Việc cần làm: bấm Đã nộp để thôi nhắc tờ khai đã nộp, bấm Đã xem để thôi nhắc cảnh báo tài sản; muốn nhắc lại thì vào trang Việc cần làm.",
+  "Bỏ nhắc lệ phí môn bài, vì khoản này đã chấm dứt từ 01/01/2026."
  ],
- "chu_ky": "Q0DfTkvHyINcFbepjtsoxkuN6Z5cCXvqedSVS05LA9oQYuNiYKnMMj1ZZEbhpVpv8bQVQ0pP-gcnhFBgHOFjoU4hGz2XrwZHh0CX9sII5VQXQGO2-rbjpPm8HojHstJtcZoV0bNjG38iOs-9KcLcEWN0WGYWKSFdypQrKCerST7m5Ggd4scxP_dgUZMybdvgwx9m1ds20NRlfv1Feomam4BaXWRGMPQz9IBCMVKFFm5ezubFYMhWS5mfLjVm3Fyahircr66r9o1pIEgnFZHS04u6rfPdZc4d__H3cu9G8mH6r_zP1Y2A5PbMFXdiFdl3u8xBEc7zZjNjkhUqhyCsBA"
+ "chu_ky": "VJqnZFIyyoRdan8pOxx50y24TPcUpDRZ1WnfLH8nUlKY_eDBt1Edx7VllHnS4qFNxDJy6FQFbFvqYSFUW1PQ8Dx8KtiXIsBfmA9us87XHAqa7FDIsWPsbfCKRDF37rQi1_o_YhsnzTAGev116rmFWauSrhKnKxNnACCavCpkf1LoveVxIxMLWEfTVlZozQIzOv5vUXhB290reCzoT0fEhwpQqKtOvQLszt8fA7cIbdztsSbB37SfpJzr2JdaY2Ts2ItSrKj77m6kf0JoZhveQnBpFb7EMYaI78t1jx6Exs-m0LPRtfli6GZ6DBOw3_0m34lHITEQ_2JiXe1wusuy0A"
 }
