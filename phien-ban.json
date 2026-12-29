@@ -1,16 +1,15 @@
 {
- "phien_ban": "5.6.0",
+ "phien_ban": "5.7.0",
  "ngay": "2026-12-29",
- "tep": "cap-nhat/so-ke-toan-5.6.0.zip",
- "sha256": "f71dbddd575a6007256681b89d820aad722dae203a391d455c79d0f521ce3098",
- "kich_thuoc": 319492,
+ "tep": "cap-nhat/so-ke-toan-5.7.0.zip",
+ "sha256": "e9406e88b892e736653b4fb03310e8e187c05ccd4778b1d023611a29585c7e21",
+ "kich_thuoc": 331152,
  "ghi_chu": [
-  "Kho: gộp hàng cùng loại nhưng khác tên trên hóa đơn mua và bán, để kho không âm và giá vốn đủ. Máy đề xuất nhóm, bạn xem rồi lưu.",
-  "Hàng bán ra có tên chưa có trong kho nay được nhắc và đưa vào nhóm, trước đây bị bỏ qua nên thiếu giá vốn.",
-  "Tính giá xuất cho nhiều tháng một lần, tự sao lưu trước khi ghi sổ.",
-  "Hóa đơn không có tiền (điều chỉnh thông tin, thay thế về 0) ghi rõ không cần ghi sổ, kèm số hóa đơn gốc; không còn nằm trong nhóm Cần xem và không bị nhắc là chưa ghi sổ.",
-  "Việc cần làm: bấm Đã nộp để thôi nhắc tờ khai đã nộp, bấm Đã xem để thôi nhắc cảnh báo tài sản; muốn nhắc lại thì vào trang Việc cần làm.",
-  "Bỏ nhắc lệ phí môn bài, vì khoản này đã chấm dứt từ 01/01/2026."
+  "Kết nối ngân hàng qua dịch vụ BankOpenAPI: tự tải giao dịch về phần Ngân hàng, chỉ đọc, không chuyển tiền và không tự ghi sổ. Bạn tự đăng ký dịch vụ và dán mã API vào app; dịch vụ này có thu phí riêng.",
+  "Giao dịch tải qua kết nối và file sao kê được ghép với nhau, không ghi hai lần. Dòng chưa chắc thì ghi rõ Có thể trùng để bạn xem.",
+  "Kết nối không có số dư, và tùy ngân hàng có thể thiếu giao dịch, nên cuối kỳ vẫn cần nạp file sao kê để đối chiếu.",
+  "Sửa số dư ngân hàng ở Đối chiếu số dư bị lấy nhầm số dư giữa ngày khi file sao kê xếp giao dịch mới nhất lên đầu (như TPBank).",
+  "Nạp nhầm file lịch sử lệnh chuyển tiền thì app báo rõ cần tải loại file nào."
  ],
- "chu_ky": "VJqnZFIyyoRdan8pOxx50y24TPcUpDRZ1WnfLH8nUlKY_eDBt1Edx7VllHnS4qFNxDJy6FQFbFvqYSFUW1PQ8Dx8KtiXIsBfmA9us87XHAqa7FDIsWPsbfCKRDF37rQi1_o_YhsnzTAGev116rmFWauSrhKnKxNnACCavCpkf1LoveVxIxMLWEfTVlZozQIzOv5vUXhB290reCzoT0fEhwpQqKtOvQLszt8fA7cIbdztsSbB37SfpJzr2JdaY2Ts2ItSrKj77m6kf0JoZhveQnBpFb7EMYaI78t1jx6Exs-m0LPRtfli6GZ6DBOw3_0m34lHITEQ_2JiXe1wusuy0A"
+ "chu_ky": "CKHUbN37igAxiVAoydY2g59dJF9D9HMs2KQ3z4oSrj3NlZ9skvTNQEyEOpknh7J82fs1KfkpGIuyj9Rjz6E37oDos3FUIfVFxSn3NnFdD06R94mnohonFrbVWMTrgGtvGTnN-Q0-wz2-zp0RPoozK8go8-YAonZVyymVA-gDqsOeokzjXyj87DN8TKI_xSeU92gt6BBlGGN30BQ-P19dkhwkTUM2C2wLzB0LkIzWBXYumwC7kp-PJ01lWGYOGTwMTjRpKWWKTD2MPH4NB5pFFA8ALBWNzVa5X_K4we6e06DBwSZbFq8Nj0GWA3LpV5XK58--76cxldRoPrZ5Kpe61w"
 }
