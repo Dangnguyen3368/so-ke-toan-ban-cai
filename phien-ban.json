@@ -1,11 +1,13 @@
 {
- "phien_ban": "5.4.7",
+ "phien_ban": "5.4.8",
  "ngay": "2026-12-29",
- "tep": "cap-nhat/so-ke-toan-5.4.7.zip",
- "sha256": "ef7ae4e50f5203f5f6873462acfcdf7ab36da24351bd0ac217c0e5030ac52f4c",
- "kich_thuoc": 295776,
+ "tep": "cap-nhat/so-ke-toan-5.4.8.zip",
+ "sha256": "ea9d2cec299dd49e73e7dfb4e838ebdd5dc8cb15ab208698cb8decd9593f5441",
+ "kich_thuoc": 297442,
  "ghi_chu": [
-  "Sửa lỗi \"CERTIFICATE_VERIFY_FAILED\" khi kết nối cổng thuế trên máy chưa có chứng chỉ gốc mới GlobalSign R46 (cổng thuế đổi chứng chỉ từ 19/11/2026)."
+  "Hóa đơn bán hàng của hộ kinh doanh (mẫu số 2, không tách thuế GTGT): tiền hàng lấy theo tổng thanh toán nên ghi sổ được; hóa đơn đã tải về tự được bổ sung.",
+  "Sửa lỗi ghi sai số tiền, ngược Nợ/Có khi hóa đơn loại này có nhiều mặt hàng dùng tài khoản khác nhau. Nếu bản cũ đã ghi sai, trang Hóa đơn liệt kê chứng từ cần xóa và ghi lại.",
+  "Hóa đơn bán ra mẫu số 2 không còn bị xếp nhầm vào nhóm 10% trên tờ khai 01/GTGT."
  ],
- "chu_ky": "FlHqDQcdZ6hu6Hx-BfNi0GUZst8KCpbbsJ8f1lPgBERs4TXxJFWYNbNKqxY9vRwFYd82kq4jkFzArKE3fv_QbLZ0B1Yiuju2HdGUDI5HKlZaJCQL9V2ffnTdvZN5-hQ9JLkhIJNJEPnNJ_bp7fvjdvOjwtbZh-gtdZF7yKXDqR0h1OPNZhP9q4pipbCPtpsm8voBEueUejUFMQa4thjPBPXkSTMlRi_ZpW8MOKUdX1R1PQWUZupHoboYVAAbhNo6k631wYeRUsm97F57UgvjrSfTuu9qK9XzQA-LaXQg6KQeXUjaweE9DVb9fbh7klErrwwsRFUQ8rfvMw9xhouRpg"
+ "chu_ky": "edzTJMA1_v3BYpD04wmNzEYulNrFANslQmYGjwR2uTmUaVAr29wyrEtdD1DuOnruKx7Mmse0ECMwiXx3ki5PcWrcpQKghvVmp9MPjaEnEqrKp_j0PxtYVUBk5eBib5yAbLEGsHaciObIDwzIpGIehs_YEVv6-343n-CrIjg-EvaW7xNo6_qOghh-jGZakYkfcURqYVOsA9HJRmXlJFu_0xX3kFXONGKNYw3ceddqS9fULHmODkl16TJcr9sm6CB4tc65QfSPMZG6V8OKPIkxKGqBSKXmf6IHgFX_OwxophfNv6LALd3SI4Pl08-QaDjicTZPDt1kt66-h_ULh1A0kw"
 }
