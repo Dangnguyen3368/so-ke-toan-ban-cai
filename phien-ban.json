@@ -1,13 +1,13 @@
 {
- "phien_ban": "5.8.2",
+ "phien_ban": "5.9.0",
  "ngay": "2026-12-30",
- "tep": "cap-nhat/so-ke-toan-5.8.2.zip",
- "sha256": "fd96d535b0b7f570f083c44f1fc48552b3398ec27e2f7b4e19053db0a7820629",
- "kich_thuoc": 362672,
+ "tep": "cap-nhat/so-ke-toan-5.9.0.zip",
+ "sha256": "4f97a229656655ac86d097d035797f19fae5388936ae6eb230e6ac16a20709d9",
+ "kich_thuoc": 823692,
  "ghi_chu": [
-  "Đối chiếu số dư ngân hàng: cộng cả giao dịch mới tải qua Kết nối ngân hàng vào số dư sao kê, nên không còn báo chênh sai mỗi khi có giao dịch mới.",
-  "Đối chiếu số dư ngân hàng: nếu chênh do tiền có sẵn trước giao dịch đầu tiên thì app nói rõ và có nút Ghi số dư ban đầu.",
-  "AI gợi ý tài khoản: không còn chọn tài khoản tổng hợp như 112, và app chặn ghi sổ khi tài khoản đối ứng trùng tài khoản ngân hàng."
+  "Hướng dẫn sử dụng ngay trong app, viết cho người không học kế toán: một bài cho hộ, cá nhân kinh doanh, một bài cho doanh nghiệp, có ảnh từng màn hình. Bấm Hướng dẫn sử dụng ở cuối menu bên trái; xem được cả khi không có mạng.",
+  "Trong bài hướng dẫn, bấm vào tên mục là mở đúng màn hình đó. Trang Ngân hàng có lối tắt sang phần hướng dẫn ngân hàng.",
+  "Hộ, cá nhân kinh doanh: không còn nhắc nhầm Tờ khai 01/GTGT, báo cáo tài chính và quyết toán TNDN của doanh nghiệp. App nhắc Thông báo doanh thu 01/TKN-CNKD khi doanh thu năm từ 1 tỷ trở xuống, nhắc khai thuế theo quý khi vượt 1 tỷ, và 01/BĐS khi có tiền cho thuê nhà."
  ],
- "chu_ky": "BeOGo7spd4i18MtdWxkTHKp_O3uhfMAL6f4J4wn3O1hyzJKT6mF-77QOqJXTmjCGUvVH4uYQdCJw8vX6YqMsEGFfm5Hcz_mKcFT_93UXLJEs_coDDd7JWTNCSrCpsfMatSeV3SOYKE8m-AIvyHYrn6qTXkE9AXrNFXl1fiYOKfhikhg0JaeipNWb0k57MgA7ygoTVNZ3NMPw8MZ8ay9781HWoYFhziYgexu9d-vyFjEMsPkXB9Mc1k-iQfQDuVvoSbNdOWLObTBtxWhDlFZc9fUXIznj6E6oSHNf8_TIrq-QxRoTYVYruWemcc9giBAZEZFA3xv1S2jaOcxWfxxdZw"
+ "chu_ky": "ZDkiYnpquUfFfBh7GxSl-G1yYd8pznjyIl2OhMPMQVaQMlQEqDTgUC2h3UE4MZf7EO-6kyln3iXbLQikpaluKtgayxlV48BzEAOtRlT5tskkBrIlXnAo5PpFmbvZXA4jhclIdE62dZ6WpFr_bBkaW6SswWE_tYM3oxY1OmgHbaiojKgCBkgAFhQSthz8muMdEKGnGXj9uIW_PdFJd_B2kIesUV2qYI_Y8iLcaWJ0NJVmcVBqtDxlSgXNVIEEwp9Z45CsQ48ZBvTPr3zITWleMNgmCz1gX86oPWeDwHPHJYhgonW9Q2xPskfmpw1xH7BfgBYNFkHZZddywrYGUslNrA"
 }
